@@ -66,3 +66,11 @@ Once you have done this, close the text editor and update the AiiDA lab home pag
 [[/my_app_step_4.png]]
 
 You can notice that it now has My App link that will bring you to a NON-existing page (because we haven't create one yet). To fix this click on the `File Manager` icon, go to the `apps/my_app` folder and click on the `New` button. Select the `Python 3` option and make the following modifications:
+- Rename it to `print_hello_world`
+- add a line `print ("Hello world!")` in the Jupyter cell
+- save the app
+the result of those actions should look as follows:
+
+[[/print_hello_world.png]]
+
+Now go back to AiiDA lab Home page and click on the `My App` link again
