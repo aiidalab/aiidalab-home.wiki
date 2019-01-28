@@ -1,1 +1,0 @@
-Here we will describe how to contribute to the community with your apps.
