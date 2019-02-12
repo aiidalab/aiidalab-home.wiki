@@ -1,4 +1,26 @@
-Here it is described how to create your own app from the point where it is visible on your own AiiDA lab installation to the point where it becomes available in the AiiDA lab [registry](https://github.com/aiidalab/aiidalab-registry)
+## Variant A: Quickstart using the AiiDA lab application cutter
+
+Open the terminal from the AiiDA lab home page. On the terminal type:
+```
+$ cd apps
+$ cookiecutter https://github.com/aiidalab/aiidalab-app-cutter.git
+app_name [template]: 
+...
+```
+
+After answering the questions asked by the app cutter, you will find a new folder inside `apps` that contains the basic structure of the app.
+In order to see the rendered version of your app, simply open (or reload) the home page.
+
+**Note** In order to start keeping track of your development using [git](https://git-scm.com/), do:
+```
+$ git init       # initialize repository
+$ git add -A     # add all files
+$ git commit     # store them in git
+```
+
+## Variant B: Step by step
+
+In the following, we provide instructions for how to create your own app from scratch, including its submission to the AiiDA lab [registry](https://github.com/aiidalab/aiidalab-registry).
 
 ### Step 1: create a folder
 
