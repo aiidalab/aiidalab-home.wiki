@@ -58,3 +58,23 @@ with
 ```
 from aiida.engine import WorkChain
 ```
+
+```
+from aiida.work.workfunction import workfunction
+```
+with
+```
+from aiida.engine import workfunction
+```
+
+7. The workflow submission should now be updated as follows:
+
+```
+running = submit(Cp2kCalculation.process(), **inputs_new)
+return ToContext(cell_opt=Calc(running))
+```
+replaced with:
+```
+running = submit(Cp2kCalculation, **inputs_new)
+return ToContext(cell_opt=running)
+```
