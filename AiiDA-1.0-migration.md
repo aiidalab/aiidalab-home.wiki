@@ -66,6 +66,18 @@ with
 ```
 from aiida.engine import workfunction
 ```
+```
+s = SturctureData()
+s.get_attrs()
+```
+with
+```
+s = SturctureData()
+s.attributes
+```
+
+
+
 
 7. The workflow submission should now be updated as follows:
 
