@@ -92,4 +92,4 @@ return ToContext(cell_opt=running)
 ```
 
 8. Changes to the `QueryBuilder`.
-Be aware that joining entities has been modified in the AiiDA 1.0. Compare the [old](https://aiida.readthedocs.io/projects/aiida-core/en/develop/querying/querybuilder/append.html#joining-entities) and the [new ones](https://aiida.readthedocs.io/projects/aiida-core/en/develop/querying/querybuilder/append.html#joining-entities) and modify it accordingly.
+Be aware that joining entities has been modified in the AiiDA 1.0. Compare the [old](https://aiida-core.readthedocs.io/en/stable/querying/querybuilder/usage.html#joining-entities) and the [new ones](https://aiida.readthedocs.io/projects/aiida-core/en/develop/querying/querybuilder/append.html#joining-entities) and modify it accordingly.
