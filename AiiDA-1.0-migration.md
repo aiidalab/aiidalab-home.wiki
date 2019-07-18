@@ -93,3 +93,7 @@ return ToContext(cell_opt=running)
 
 8. Changes to the `QueryBuilder`.
 Be aware that joining entities has been modified in the AiiDA 1.0. Compare the [old](https://aiida-core.readthedocs.io/en/stable/querying/querybuilder/usage.html#joining-entities) and the [new ones](https://aiida.readthedocs.io/projects/aiida-core/en/develop/querying/querybuilder/append.html#joining-entities) and modify it accordingly.
+
+Use `WorkChainNode` to query for work chains, `WorkFunctionNode` to query for work functions and `WorkflowNode` to query for both of them.
+
+Use `CalcJobNode` to query for calculations, `CalcFunctionNode` to query for calculation function and `CalculationNode` to query for both of them.
