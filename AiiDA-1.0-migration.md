@@ -65,6 +65,16 @@ s = SturctureData()
 s.attributes
 ```
 
+## Managing processes
+In AiiDA 1.0 to access the process outputs one should use:
+```
+process.outputs
+```
+instead of:
+```
+process.get_outputs_dict()
+```
+
 ## Managing the work chains
 If your app contains work chains, they must also be migrated. Please use [this](https://aiida-core.readthedocs.io/en/latest/concepts/workflows.html) and [this](https://aiida-core.readthedocs.io/en/latest/working/workflows.html) link to consult the current state of the work chains development. The submission of the work chains should be slightly updated. Replace this
 ```
